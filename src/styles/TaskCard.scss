@@ -1,0 +1,128 @@
+.task-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  cursor: grab;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+  border: 1px solid #e0e0e0;
+
+  &:active {
+    cursor: grabbing;
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-color: #667eea;
+  }
+
+  .task-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+
+    .task-status-badge {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-weight: 500;
+
+      &.status-todo {
+        background: #e3f2fd;
+        color: #1976d2;
+      }
+
+      &.status-progress {
+        background: #fff3e0;
+        color: #f57c00;
+      }
+
+      &.status-review {
+        background: #f3e5f5;
+        color: #7b1fa2;
+      }
+
+      &.status-done {
+        background: #e8f5e9;
+        color: #388e3c;
+      }
+    }
+
+    .task-id {
+      font-family: monospace;
+      font-size: 0.7rem;
+      font-weight: bold;
+      color: #667eea;
+      background: #f0f2ff;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+  }
+
+  .task-title {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .task-subtitle {
+    color: #666;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .task-details {
+    background: #f8f9fa;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+
+    .task-detail {
+      display: flex;
+      gap: 0.5rem;
+      font-size: 0.7rem;
+      margin-bottom: 0.25rem;
+
+      .detail-label {
+        font-weight: 600;
+        color: #555;
+        min-width: 70px;
+      }
+
+      .detail-value {
+        color: #777;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .task-description {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    background: #fafafa;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    color: #666;
+    line-height: 1.4;
+  }
+
+  .task-card-footer {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed #e0e0e0;
+
+    .drag-hint {
+      font-size: 0.6rem;
+      color: #999;
+      display: block;
+      text-align: center;
+    }
+  }
+}

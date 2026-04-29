@@ -1,0 +1,149 @@
+.admin-panel {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  h1 {
+    margin-bottom: 2rem;
+    color: #333;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #e0e0e0;
+    flex-wrap: wrap;
+
+    button {
+      padding: 0.75rem 1.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s;
+
+      &:hover {
+        background: #f0f0f0;
+      }
+
+      &.active {
+        color: #667eea;
+        border-bottom: 2px solid #667eea;
+      }
+    }
+  }
+
+  .form-container {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .manage-section {
+    .manage-block {
+      margin-bottom: 2rem;
+      
+      h3 {
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid #f0f0f0;
+        color: #333;
+      }
+    }
+
+    .items-list {
+      .list-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem;
+        border-bottom: 1px solid #eee;
+        
+        &:hover {
+          background: #f8f9ff;
+        }
+        
+        .item-info {
+          display: flex;
+          gap: 1rem;
+          align-items: center;
+          flex-wrap: wrap;
+          
+          .item-id {
+            font-family: monospace;
+            font-weight: bold;
+            color: #667eea;
+            background: #f0f2ff;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+          }
+          
+          .item-title, .item-name {
+            font-weight: 500;
+          }
+          
+          .item-status {
+            font-size: 0.7rem;
+            padding: 0.2rem 0.5rem;
+            background: #f0f0f0;
+            border-radius: 4px;
+          }
+          
+          .item-position, .item-department {
+            font-size: 0.8rem;
+            color: #666;
+          }
+        }
+        
+        .delete-btn {
+          padding: 0.3rem 0.8rem;
+          background: #ff5252;
+          color: white;
+          border: none;
+          border-radius: 4px;
+          cursor: pointer;
+          
+          &:hover {
+            background: #ff1744;
+          }
+        }
+      }
+    }
+
+    .sprint-info {
+      background: #f8f9ff;
+      padding: 1rem;
+      border-radius: 8px;
+      
+      p {
+        margin: 0.5rem 0;
+        
+        strong {
+          color: #667eea;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 1rem;
+
+    .form-container {
+      padding: 1rem;
+    }
+
+    .items-list .list-item {
+      flex-direction: column;
+      gap: 0.5rem;
+      
+      .item-info {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  }
+}
